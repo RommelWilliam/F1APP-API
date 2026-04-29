@@ -1,0 +1,1 @@
+{"descripcion":"Campeonato Canadiense  ","disponibilidad":4000,"fecha":"2025-05-28","lugar":"Carretera de Canada","nombre_evento":"Campeonato Nacional Canadiense","precio_normal":500.0,"precio_vip":930.0}
